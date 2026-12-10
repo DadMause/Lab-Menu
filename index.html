@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портал лабораторних робіт №№7–10 | ФКН</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body class="theme-default">
+    <div class="bg-layer bg-default active" id="bg-default"></div>
+    <div class="bg-layer bg-lr7" id="bg-lr7"></div>
+    <div class="bg-layer bg-lr8" id="bg-lr8"></div>
+    <div class="bg-layer bg-lr9" id="bg-lr9"></div>
+    <div class="bg-layer bg-lr10" id="bg-lr10"></div>
+    <img id="dvd-logo" src="LR8/dvd1.png" alt="DVD Logo" aria-hidden="true">
+    <div class="portal-wrapper d-flex flex-column min-vh-100">
+        <header class="glass-header sticky-top">
+            <div class="container py-3 d-flex flex-wrap justify-content-between align-items-center gap-3">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="brand-badge">JS / jQuery</div>
+                    <div>
+                        <h1 class="h5 mb-0 fw-bold text-white">Лабораторні роботи №№7–10</h1>
+                        <small class="text-light opacity-75">Наведіть на картку, щоб змінити фон та переглянути тему роботи</small>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="container my-auto py-4 py-md-5">
+            <div class="row g-4" id="labsGrid">
+                <div class="col-12 col-sm-6 col-xl-3 lab-col">
+                    <article class="lab-card h-100" data-lab="lr7" tabindex="0">
+                        <div class="card-top-preview preview-lr7">
+                            <span class="lab-number-badge">ЛР №7</span>
+                            <img src="LR7/orb1.png" alt="Магічна куля" class="preview-icon" onerror="this.style.display='none'">
+                        </div>
+                        <div class="card-body d-flex flex-column p-4">
+                            <h2 class="h5 fw-bold text-white mb-2">Магічна куля передбачень</h2>
+                            <p class="card-desc small flex-grow-1 mb-3">
+                                Інтерактивна куля передбачень із перемиканням персонажів, анімацією світіння та генерацією відповідей.
+                            </p>
+                            <div class="tech-tags mb-3">
+                                <span class="badge">HTML5</span>
+                                <span class="badge">CSS3</span>
+                                <span class="badge">DOM JS</span>
+                            </div>
+                            <a href="https://dadmause.github.io/magic-ball/" class="btn btn-lab btn-lr7 w-100 fw-semibold lab-link" data-lab-id="lr7">
+                                <span>Відкрити ЛР №7</span>
+                                <i class="bi bi-arrow-up-right-circle ms-1"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-3 lab-col">
+                    <article class="lab-card h-100" data-lab="lr8" tabindex="0">
+                        <div class="card-top-preview preview-lr8">
+                            <span class="lab-number-badge">ЛР №8</span>
+                            <span class="dvd-tag"><i class="bi bi-disc-fill me-1"></i>+ DVD</span>
+                            <img src="LR8/dvd1.png" alt="DVD логотип" class="preview-icon dvd-mini" onerror="this.style.display='none'">
+                        </div>
+                        <div class="card-body d-flex flex-column p-4">
+                            <h2 class="h5 fw-bold text-white mb-2">Користувач vs Комп'ютер</h2>
+                            <p class="card-desc small flex-grow-1 mb-3">
+                                Гра на порівняння випадкових чисел до 3 перемог з історією раундів та рухомим логотипом DVD на фоні.
+                            </p>
+                            <div class="tech-tags mb-3">
+                                <span class="badge">HTML5</span>
+                                <span class="badge">CSS3</span>
+                                <span class="badge">JS Animation</span>
+                            </div>
+                            <a href="https://dadmause.github.io/user-vs-comp/" class="btn btn-lab btn-lr8 w-100 fw-semibold lab-link" data-lab-id="lr8">
+                                <span>Відкрити ЛР №8</span>
+                                <i class="bi bi-arrow-up-right-circle ms-1"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-3 lab-col">
+                    <article class="lab-card h-100" data-lab="lr9" tabindex="0">
+                        <div class="card-top-preview preview-lr9">
+                            <span class="lab-number-badge">ЛР №9</span>
+                            <img src="LR9/cards/Ace P.svg" alt="Карта туз" class="preview-icon card-mini" onerror="this.style.display='none'">
+                        </div>
+                        <div class="card-body d-flex flex-column p-4">
+                            <h2 class="h5 fw-bold text-white mb-2">Гра «21» — ФКН edition</h2>
+                            <p class="card-desc small flex-grow-1 mb-3">
+                                Карткова гра проти комп’ютера на 54-картковій колоді з підрахунком очок, тузами та статистикою перемог.
+                            </p>
+                            <div class="tech-tags mb-3">
+                                <span class="badge">HTML5</span>
+                                <span class="badge">SVG Cards</span>
+                                <span class="badge">JavaScript</span>
+                            </div>
+                            <a href="https://dadmause.github.io/21/" class="btn btn-lab btn-lr9 w-100 fw-semibold lab-link" data-lab-id="lr9">
+                                <span>Відкрити ЛР №9</span>
+                                <i class="bi bi-arrow-up-right-circle ms-1"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-3 lab-col">
+                    <article class="lab-card h-100" data-lab="lr10" tabindex="0">
+                        <div class="card-top-preview preview-lr10">
+                            <span class="lab-number-badge">ЛР №10</span>
+                            <img src="LR10/fruits/images.jpg" alt="Слот фрукт" class="preview-icon slot-mini" onerror="this.style.display='none'">
+                        </div>
+                        <div class="card-body d-flex flex-column p-4">
+                            <h2 class="h5 fw-bold text-white mb-2">Однорукий бандит</h2>
+                            <p class="card-desc small flex-grow-1 mb-3">
+                                Ігровий автомат 3×3 із трьома спробами, анімацією обертання барабанів та перевіркою виграшних ліній.
+                            </p>
+                            <div class="tech-tags mb-3">
+                                <span class="badge">HTML5</span>
+                                <span class="badge">CSS Grid</span>
+                                <span class="badge">JavaScript</span>
+                            </div>
+                            <a href="https://dadmause.github.io/CASINO/" class="btn btn-lab btn-lr10 w-100 fw-semibold lab-link" data-lab-id="lr10">
+                                <span>Відкрити ЛР №10</span>
+                                <i class="bi bi-arrow-up-right-circle ms-1"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </main>
+        <footer class="glass-footer py-3 mt-auto">
+            <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2 small text-light opacity-75">
+                <span>ЧНУ ім. Петра Могили • Факультет комп’ютерних наук</span>
+                <span>HTML5 • CSS3 • Bootstrap 5 • JavaScript • jQuery</span>
+            </div>
+        </footer>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
